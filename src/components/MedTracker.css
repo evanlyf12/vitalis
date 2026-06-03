@@ -1,0 +1,76 @@
+.med-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.med-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.75rem 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.med-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.med-icon.taken {
+  background: var(--accent-l);
+}
+
+.med-icon.missed {
+  background: var(--warn-l);
+}
+
+.med-icon.upcoming {
+  background: var(--surface-2);
+}
+
+.med-name {
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.med-time {
+  font-size: 0.68rem;
+  color: var(--text-3);
+}
+
+.med-badge {
+  margin-left: auto;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  cursor: pointer;
+  border: none;
+  font-family: "DM Sans", sans-serif;
+}
+
+.med-badge.taken {
+  background: var(--accent-l);
+  color: var(--accent);
+}
+
+.med-badge.missed {
+  background: var(--warn-l);
+  color: var(--warn);
+}
+
+.med-badge.upcoming {
+  background: var(--surface-2);
+  color: var(--text-3);
+}
